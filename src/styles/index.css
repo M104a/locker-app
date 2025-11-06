@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@theme {
+  --drop-shadow-border: 0 0px 1px rgba(255, 255, 255, 1); 
+}
